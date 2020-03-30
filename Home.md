@@ -16,4 +16,9 @@ Welcome to the Proecting wiki!
 
 **Требования к системе**--https://github.com/surazhevkirill123/Proecting/wiki/System-requirements
 
+**Требования к пользовательскому интерфейсу**--https://github.com/surazhevkirill123/Proecting/wiki/User-interface-requirements
+
+**Backlog**--https://github.com/surazhevkirill123/Proecting/projects/1
+
+**Sketches**--https://www.figma.com/file/62sgBMgTGZXY2zrIbUgQCE/Untitled?node-id=0%3A1
 
