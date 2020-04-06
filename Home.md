@@ -21,4 +21,5 @@ Welcome to the Proecting wiki!
 **Backlog**--https://github.com/surazhevkirill123/Proecting/projects/1
 
 **Sketches**--https://www.figma.com/file/62sgBMgTGZXY2zrIbUgQCE/Untitled?node-id=0%3A1
+**UML**--https://github.com/surazhevkirill123/Proecting/blob/master/TravelAgencyUml.png
 
